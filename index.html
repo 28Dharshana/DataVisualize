@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DataViz - Excel Analytics Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Navbar -->
+    <nav class="bg-white shadow p-4 flex items-center gap-3">
+        <div class="w-10 h-10 bg-blue-100 rounded-xl flex items-center justify-center">
+            
+        </div>
+        <div>
+            <h1 class="text-xl font-semibold">DataViz</h1>
+            <p class="text-sm text-gray-500">Excel Analytics Dashboard</p>
+        </div>
+    </nav>
+
+    <!-- Upload Section -->
+    <section class="flex flex-col items-center justify-center py-20">
+        <h2 class="text-4xl font-bold mb-4">Upload Your Data</h2>
+        <p class="text-gray-600 mb-10">Drop your Excel file to instantly visualize and analyze your data</p>
+
+        <div class="border-2 border-dashed border-gray-300 w-2/3 max-w-2xl h-72 rounded-xl flex flex-col items-center justify-center bg-white hover:bg-gray-100 transition">
+            <div class="flex flex-col items-center">
+                <div class="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center text-3xl">⬆️</div>
+                <p class="mt-4 font-medium">Drop your Excel file here</p>
+                <p class="text-blue-600 cursor-pointer">or click to browse</p>
+                <p class="text-xs text-gray-400 mt-2">Supports .xlsx, .xls, and .csv files</p>
+            </div>
+
+            <input type="file" id="fileInput" accept=".xlsx,.xls,.csv" class="hidden">
+        </div>
+    </section>
+
+    <footer class="text-center py-4 text-gray-500">
+        DataViz – Excel Analytics Dashboard
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
